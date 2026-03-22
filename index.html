@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deliway | Main Branch</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: #020617;
+  color: white;
+  overflow-x: hidden;
+}
+
+/* ANIMATED BACKGROUND GLOW */
+body::before {
+  content: "";
+  position: fixed;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, #ff4757, transparent 60%);
+  top: -200px;
+  left: -200px;
+  filter: blur(120px);
+  animation: moveGlow 10s infinite alternate;
+}
+
+@keyframes moveGlow {
+  to {
+    transform: translate(200px, 200px);
+  }
+}
+
+/* NAV */
+nav {
+  position: fixed;
+  width: 100%;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  backdrop-filter: blur(12px);
+  background: rgba(255,255,255,0.05);
+  z-index: 1000;
+}
+
+nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+  opacity: 0.8;
+}
+
+/* HERO */
+header {
+  height: 100vh;
+  background: url('https://image2url.com/r2/default/images/1774188881718-c2f00494-24bf-4feb-8f09-c211081c98bc.png') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+}
+
+header::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.8), #020617);
+}
+
+.hero {
+  position: relative;
+  z-index: 1;
+  animation: fadeUp 1.5s ease;
+}
+
+.hero h1 {
+  font-size: 70px;
+  letter-spacing: 2px;
+}
+
+.hero p {
+  margin-top: 10px;
+  font-size: 22px;
+  opacity: 0.9;
+}
+
+/* BUTTON */
+.btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 15px 30px;
+  background: linear-gradient(45deg, #ff4757, #ff6b81);
+  border-radius: 12px;
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  box-shadow: 0 0 20px rgba(255,71,87,0.5);
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 40px rgba(255,71,87,0.8);
+}
+
+/* SECTION */
+section {
+  padding: 100px 20px;
+  max-width: 1100px;
+  margin: auto;
+  text-align: center;
+}
+
+/* GLASS CARDS */
+.card {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.1);
+  backdrop-filter: blur(10px);
+  padding: 25px;
+  border-radius: 16px;
+  width: 260px;
+  transition: 0.4s;
+}
+
+.card:hover {
+  transform: translateY(-15px) scale(1.03);
+  box-shadow: 0 0 30px rgba(255,255,255,0.1);
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+/* LINKS */
+.links a {
+  display: inline-block;
+  margin: 10px;
+  padding: 14px 20px;
+  border-radius: 10px;
+  text-decoration: none;
+  color: white;
+  background: rgba(255,255,255,0.05);
+  transition: 0.3s;
+}
+
+.links a:hover {
+  background: #ff4757;
+}
+
+/* STAFF */
+.staff-card {
+  background: rgba(255,255,255,0.05);
+  padding: 20px;
+  border-radius: 16px;
+  width: 220px;
+  transition: 0.4s;
+}
+
+.staff-card img {
+  width: 100px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+.staff-card:hover {
+  transform: scale(1.08);
+}
+
+/* GRID */
+.grid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* ANIM */
+@keyframes fadeUp {
+  from {opacity: 0; transform: translateY(50px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <h2>Deliway</h2>
+  <div>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Links</a>
+  </div>
+</nav>
+
+<header>
+  <div class="hero">
+    <h1>Deliway</h1>
+    <p>Main Branch Experience</p>
+    <a class="btn" href="https://www.roblox.com/games/95286455406278/Main-Branch-Deliway" target="_blank">Play Now</a>
+  </div>
+</header>
+
+<section>
+  <h2>Why Deliway?</h2>
+  <div class="cards">
+    <div class="card">⚡ Fast Service</div>
+    <div class="card">🍔 Fresh Ingredients</div>
+    <div class="card">🌍 Multiplayer Fun</div>
+  </div>
+</section>
+
+<section>
+  <h2>Explore</h2>
+  <div class="links">
+    <a href="https://discord.gg/k8hmWXQq4D">Discord</a>
+    <a href="https://www.roblox.com/communities/35940904/Deliway-Corporation#!/about">Group</a>
+    <a href="https://www.roblox.com/games/105160488245754/Training-Hub-Deliway">Training</a>
+    <a href="https://www.roblox.com/games/131188105404296/Application-Hub-Deliway">Apply</a>
+  </div>
+</section>
+
+<section>
+  <h2>Leadership</h2>
+  <div class="grid">
+    <div class="staff-card">
+      <img src="https://via.placeholder.com/100">
+      <h3>Lewis</h3>
+      <p>Founder & Developer</p>
+    </div>
+    <div class="staff-card">
+      <img src="https://via.placeholder.com/100">
+      <h3>Dylan</h3>
+      <p>Chief Operating Officer</p>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
